@@ -7281,7 +7281,7 @@ snapshots:
     dependencies:
       '@noble/hashes': 1.8.0
       clsx: 1.2.1
-      eventemitter3: 5.0.4
+      eventemitter3: 5.0.1
       preact: 10.24.3
 
   '@colors/colors@1.5.0':
@@ -12609,7 +12609,7 @@ snapshots:
     dependencies:
       cli-truncate: 4.0.0
       colorette: 2.0.20
-      eventemitter3: 5.0.4
+      eventemitter3: 5.0.1
       log-update: 6.1.0
       rfdc: 1.4.1
       wrap-ansi: 9.0.0
@@ -14198,7 +14198,7 @@ snapshots:
     dependencies:
       '@types/bn.js': 5.2.0
       '@types/pegjs': 0.10.6
-      bn.js: 5.2.2
+      bn.js: 5.2.3
       case-shift: 2.5.3
       crc-32: 1.2.2
       pegjs: 0.10.0
