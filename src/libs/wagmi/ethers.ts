@@ -8,6 +8,7 @@ const clientToProvider = (client: Client<Transport, Chain>) => {
     chainId: chain.id,
     name: chain.name,
     ensAddress: chain.contracts?.ensRegistry?.address,
+    ensUniversalResolver: chain.contracts?.ensUniversalResolver?.address,
   };
   return new BrowserProvider(transport, network, { staticNetwork: true });
 };
@@ -35,6 +36,7 @@ export const clientToSigner = (client: Client<Transport, Chain, Account>) => {
     chainId: chain.id,
     name: chain.name,
     ensAddress: chain.contracts?.ensRegistry?.address,
+    ensUniversalResolver: chain.contracts?.ensUniversalResolver?.address,
   };
   const provider = new BrowserProvider(transport, network);
   return provider.getSigner(account.address);
